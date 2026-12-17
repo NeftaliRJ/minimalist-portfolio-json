@@ -1,18 +1,20 @@
 {
+  "meta": {
+    "lastModified": "2026-12-16",
+    "version": "2.0.0"
+  },
   "basics": {
     "name": "Neftali Ramos Jimenez",
-    "label": "Software Engineer con más de 5 años de experiencia",
+    "label": "Senior Software Engineer",
     "image": "/me.webp",
-    "email": "neftali.ramosj@gmail.com",
-    "phone": "+52 9981012640",
-    "url": "https://neftalirj.com",
-    "summary": "Especialista en desarrollo de software con +5 años de experiencia, enfocado en soluciones backend y full stack para sectores clave como salud, turismo y automotriz. Expertise en tecnologías como JavaScript, TypeScript y Python, con un fuerte enfoque en optimización y calidad de código. Apasionado por la innovación y la colaboración en equipos globales, impulsando mejoras significativas en rendimiento y eficiencia.",
+    "email": "neftali@neftalirj.com",
+    "url": "https://resume.neftalirj.com",
+    "summary": "Senior Software Engineer con más de 7 años de experiencia construyendo sistemas backend escalables para banca, fintech y logística. Especializado en Node.js, TypeScript, PostgreSQL, AWS, sistemas distribuidos y procesamiento de transacciones financieras, con enfoque en integridad de datos, confiabilidad y rendimiento.",
     "location": {
-      "address": "",
-      "postalCode": "77500",
-      "city": "Cancun",
+      "city": "Cancún",
       "countryCode": "MX",
-      "region": "Mexico"
+      "region": "Quintana Roo",
+      "country": "México"
     },
     "profiles": [
       {
@@ -40,204 +42,103 @@
         "username": "neftali-ramos",
         "url": "https://stackoverflow.com/users/15899842/neftali-ramos"
       }
-    ]
+    ],
+    "headline": "Senior Software Engineer · Node.js, TypeScript, AWS · Banca y Fintech"
   },
   "work": [
     {
-      "name": "Wizeline",
-      "position": "Software Engineer",
-      "url": "https://www.wizeline.com/es/",
-      "startDate": "2021-09-01",
+      "name": "DaCodes",
+      "position": "Senior Software Engineer",
+      "url": "https://dacodes.com/",
+      "location": "Remoto",
+      "startDate": "2026-08-01",
       "endDate": null,
-      "summary": "Colaboro con clientes internacionales, enfocándome en la adopción de nuevas tecnologías y el desarrollo de sistemas múltiples. Trabajando en equipos globales, aporto en diversas áreas como desarrollo Front-end, Back-end, DevOps. Destaco por crear una herramienta de automatización que mejoró en un 24% la rapidez en la resolución de tickets de soporte, optimizando significativamente el proceso de atención al cliente y la eficiencia operativa.",
-      "highlights": []
+      "summary": "Ingeniería backend para una plataforma bancaria internacional.",
+      "highlights": [
+        "Mantengo y mejoro APIs críticas en .NET para una plataforma bancaria internacional, con enfoque en confiabilidad e integridad de datos.",
+        "Implemento mejoras de backend e integraciones de servicios con TypeScript y .NET.",
+        "Ejecuto migraciones de aplicaciones, resolviendo compatibilidad, requisitos de despliegue y estabilidad en producción.",
+        "Aprovisiono y configuro entornos en AWS para despliegues de aplicaciones y gestión de infraestructura.",
+        "Diagnostico fallas de APIs, problemas de integración e incidentes de producción en servicios distribuidos.",
+        "Colaboro con equipos de ingeniería y negocio para entregar soluciones mantenibles desde los requerimientos hasta el despliegue."
+      ]
+    },
+    {
+      "name": "Wizeline",
+      "position": "Software Engineer III",
+      "url": "https://www.wizeline.com/",
+      "location": "Remoto",
+      "startDate": "2021-09-01",
+      "endDate": "2026-08-01",
+      "summary": "Ingeniería backend para una plataforma bancaria de EE. UU.",
+      "highlights": [
+        "Diseñé y mantuve servicios backend escalables para una plataforma bancaria de EE. UU. con Node.js, TypeScript, REST, GraphQL, AWS y bases de datos distribuidas.",
+        "Desarrollé y mantuve flujos de transacciones financieras, garantizando integridad de datos, atomicidad, consistencia y procesamiento confiable de operaciones monetarias.",
+        "Implementé operaciones transaccionales en base de datos y APIs idempotentes para evitar procesamiento duplicado y mantener la consistencia entre transacciones financieras.",
+        "Trabajé con SQL, MongoDB y DynamoDB en modelado de datos, optimización de consultas, transacciones e integraciones backend para operaciones bancarias críticas.",
+        "Colaboré con equipos de producto e ingeniería para evaluar requerimientos, identificar casos límite y diseñar soluciones mantenibles.",
+        "Mejoré la confiabilidad en producción mediante monitoreo, diagnóstico de rendimiento, análisis de causa raíz y resolución de incidentes.",
+        "Participé en guardias on-call, revisé código y mentoré a ingenieros en desarrollo backend y preparación para producción."
+      ]
     },
     {
       "name": "Kavak",
-      "position": "Mid Software Engineer",
-      "url": "https://www.kavak.com/mx",
-      "startDate": "2021-07-01",
-      "endDate": "2022-11-01",
-      "summary": "Como parte del equipo de desarrollo, jugué un papel fundamental en la migración y actualización del sistema logístico de autos, poniendo especial énfasis en la confiabilidad de la información, su integridad y rapidez. Aunque contratado inicialmente como Desarrollador Backend, mi rol se expandió hacia tareas Full Stack, permitiéndome aportar significativamente en varias áreas del proyecto.",
-      "highlights": []
-    },
-    {
-      "name": "Dirección General de Turismo Cancún",
-      "position": "Full Stack Developer",
+      "position": "Back End Developer",
+      "url": "https://www.kavak.com/",
+      "location": "México",
       "startDate": "2021-01-01",
-      "endDate": "2021-07-01",
-      "summary": "Desempeñé un papel clave en la creación desde cero de la página de turismo del estado de Quintana Roo. Destaqué en la automatización de procesos y en la migración de sistemas obsoletos a soluciones tecnológicas más avanzadas. Mis responsabilidades incluyeron la construcción de requisitos técnicos, la automatización de tareas mediante web scraping con Python, y la creación de APIs utilizando NodeJS con GraphQL, contribuyendo significativamente a la modernización y eficiencia de los sistemas de información turística.",
-      "highlights": []
+      "endDate": "2021-09-01",
+      "summary": "Servicios backend para logística de vehículos de alto volumen.",
+      "highlights": [
+        "Desarrollé y mantuve servicios backend con Node.js, TypeScript y NestJS para operaciones logísticas de alto volumen.",
+        "Construí APIs REST e integré servicios internos para flujos críticos del negocio.",
+        "Trabajé con bases de datos SQL y NoSQL, incluyendo modelado de datos y optimización de consultas.",
+        "Monitoreé AWS Lambda y CloudWatch para diagnosticar problemas en producción y mejorar la confiabilidad.",
+        "Apoyé pipelines de CI/CD, despliegues automatizados y mantenimiento de servicios backend."
+      ]
     },
     {
-      "name": "Mi expediente Medico",
-      "position": "Backend Developer",
+      "name": "Mi Expediente Médico",
+      "position": "Back End Developer",
+      "location": "Cancún, México",
       "startDate": "2019-08-01",
       "endDate": "2021-01-01",
-      "summary": "Contribuí al desarrollo de software médico integral, destacándome por mi alta productividad en la finalización de tareas. Formé parte de un equipo que desarrolló nuevos módulos enfocados en el área de urgencias, utilizando PHP 7 y JavaScript. Participé en la migración de servicios de PHP a tecnologías avanzadas y mentoría a nuevos integrantes, además de involucrarme en la refactorización de código legacy, desarrollo de API con Node.js y TypeScript, contribuyendo a la mejora continua del software y la eficiencia del equipo.",
-      "highlights": []
+      "summary": "Backend para una plataforma de expediente clínico electrónico.",
+      "highlights": [
+        "Desarrollé módulos backend y APIs REST para una plataforma de expediente clínico electrónico con PHP, JavaScript, Node.js y SQL.",
+        "Implementé lógica de negocio e integraciones de base de datos para información médica sensible.",
+        "Refactoricé aplicaciones legacy con patrones MVC para mejorar la mantenibilidad y la calidad del código.",
+        "Desarrollé pruebas unitarias y apoyé la depuración de APIs, la confiabilidad de la aplicación y los flujos clínicos."
+      ]
     }
   ],
-  "volunteer": [
+  "leadership": [
     {
-      "organization": "Organization",
-      "position": "Volunteer",
-      "url": "https://organization.com/",
-      "startDate": "2012-01-01",
-      "endDate": "2013-01-01",
-      "summary": "Description…",
-      "highlights": ["Awarded 'Volunteer of the Month'"]
+      "name": "Wizeline",
+      "position": "Mentor de Ingeniería de Software / Entrevistador Técnico",
+      "location": "Remoto",
+      "startDate": "2021-09-01",
+      "endDate": "2026-06-01",
+      "summary": "Mentoría técnica y entrevistas.",
+      "highlights": [
+        "Brindé mentoría práctica en desarrollo backend, fundamentos de programación, depuración, soporte en producción y calidad de código.",
+        "Guié a ingenieros en resolución de problemas técnicos, decisiones de implementación y diagnóstico en producción, sin dejar de participar activamente en el desarrollo.",
+        "Realicé entrevistas técnicas evaluando conocimientos de backend, pensamiento sistémico, resolución de problemas y fundamentos de programación.",
+        "Promoví prácticas de ingeniería consistentes mediante revisiones técnicas, mentoría y colaboración entre equipos distribuidos."
+      ]
     }
   ],
   "education": [
     {
       "institution": "Universidad del Caribe",
       "url": "https://www.unicaribe.mx/",
-      "area": "Ingeniero en Datos e Inteligencia Organizacional",
+      "area": "Ingeniería en Datos e Inteligencia Organizacional",
       "studyType": "Bachelor",
-      "startDate": "2015-01-02",
-      "endDate": "2021-01-02",
+      "startDate": "2015-08-01",
+      "endDate": "2020-07-01",
       "score": "9.0",
-      "courses": []
-    }
-  ],
-  "awards": [
-    {
-      "title": "Award",
-      "date": "2014-11-01",
-      "awarder": "Company",
-      "summary": "There is no spoon."
-    }
-  ],
-  "certificates": [
-    {
-      "name": "Certificate",
-      "date": "2021-11-07",
-      "issuer": "Company",
-      "url": "https://certificate.com"
-    }
-  ],
-  "publications": [
-    {
-      "name": "Publication",
-      "publisher": "Company",
-      "releaseDate": "2014-10-01",
-      "url": "https://publication.com",
-      "summary": "Description…"
-    }
-  ],
-  "skills": [
-    {
-      "name": "HTML",
-      "level": "Master",
-      "keywords": ["Desarrollo Web", "Frontend"]
-    },
-    {
-      "name": "CSS",
-      "level": "Master",
-      "keywords": ["Desarrollo Web", "Frontend", "Diseño Responsive"]
-    },
-    {
-      "name": "JavaScript",
-      "level": "Master",
-      "keywords": ["Desarrollo Web", "Frontend", "Backend", "Fullstack"]
-    },
-    {
-      "name": "TypeScript",
-      "level": "Avanzado",
-      "keywords": []
-    },
-    {
-      "name": "React",
-      "level": "Avanzado",
-      "keywords": ["Desarrollo Web", "Frontend", "JavaScript Library", "UI"]
-    },
-    {
-      "name": "Tailwind",
-      "level": "Avanzado",
-      "keywords": []
-    },
-    {
-      "name": "NodeJS",
-      "level": "Avanzado",
-      "keywords": ["Desarrollo Web", "Backend", "JavaScript", "Servidor"]
-    },
-    {
-      "name": "NestJs",
-      "level": "Avanzado",
-      "keywords": []
-    },
-    {
-      "name": "MySQL",
-      "level": "Avanzado",
-      "keywords": []
-    },
-    {
-      "name": "PostgreSQL",
-      "level": "Avanzado",
-      "keywords": []
-    },
-    {
-      "name": "Git",
-      "level": "Avanzado",
-      "keywords": ["Control de Versiones", "Colaboración", "Código Fuente"]
-    },
-    {
-      "name": "GitHub",
-      "level": "Avanzado",
-      "keywords": []
-    },
-    {
-      "name": "Jenkins",
-      "level": "Avanzado",
-      "keywords": []
-    },
-    {
-      "name": "Docker",
-      "level": "Avanzado",
-      "keywords": []
-    },
-    {
-      "name": "Kubernetes",
-      "level": "Avanzado",
-      "keywords": []
-    },
-    {
-      "name": "Python",
-      "level": "Avanzado",
-      "keywords": []
-    },
-    {
-      "name": "Astro",
-      "level": "Avanzado",
-      "keywords": []
-    },
-    {
-      "name": "AWS",
-      "level": "Avanzado",
-      "keywords": []
-    }
-  ],
-  "languages": [
-    {
-      "language": "Spanish",
-      "fluency": "Native speaker"
-    },
-    {
-      "language": "English",
-      "fluency": "Advanced"
-    }
-  ],
-  "interests": [
-    {
-      "name": "Wildlife",
-      "keywords": ["Ferrets", "Unicorns"]
-    }
-  ],
-  "references": [
-    {
-      "name": "Jane Doe",
-      "reference": "Reference…"
+      "courses": [],
+      "location": "Cancún, Quintana Roo, México"
     }
   ],
   "projects": [
@@ -245,22 +146,29 @@
       "name": "Payli",
       "isActive": true,
       "description": "Payli agiliza y asegura las transacciones inmobiliarias de alquiler. Simplificamos el proceso y brindamos más seguridad a las empresas del sector inmobiliario.",
-      "highlights": ["Co-Founder"],
-      "url": "https://es.linkedin.com/company/payli-es"
+      "highlights": [
+        "Co-Founder"
+      ],
+      "url": "https://es.linkedin.com/company/payli-es",
+      "featured": true
     },
     {
       "name": "Medatry",
       "isActive": false,
       "description": "Software médico de última generación para doctores y pacientes, enfocado en martener tu expediente medico electronico.",
       "highlights": [],
-      "url": "https://medatry.com/"
+      "url": "https://medatry.com/",
+      "featured": false
     },
     {
       "name": "Askin Real Estate",
       "isActive": false,
       "description": "Plataforma de administración de propiedades en Mexico, enfocada en la venta y renta de propiedades en la Riviera Maya.",
-      "highlights": ["Migracion de PHP a NodeJS"],
-      "url": "https://new.askinrealestate.com/"
+      "highlights": [
+        "Migracion de PHP a NodeJS"
+      ],
+      "url": "https://new.askinrealestate.com/",
+      "featured": true
     },
     {
       "name": "Palma Real Properties",
@@ -270,28 +178,32 @@
         "Ahorre en costes de operación",
         "Aumente la eficiencia en un 20%"
       ],
-      "url": "https://palmarealtors.com/"
+      "url": "https://palmarealtors.com/",
+      "featured": true
     },
     {
       "name": "SoyCancunTours",
       "isActive": false,
       "description": "Pagina Turistica enfocada en la reserva y administracion de tours en Cancun y la Riviera Maya.",
       "highlights": [],
-      "url": "https://soycancuntours.com/"
+      "url": "https://soycancuntours.com/",
+      "featured": false
     },
     {
       "name": "Sensor",
       "isActive": false,
       "description": "Herramienta de Machine Learning que te ayuda a detectar indicios de corrupción en los procesos de compra en Coahuila de una manera más rápida usando información pública.",
-      "highlights": [""],
-      "url": "https://sensor.neftalirj.com/"
+      "highlights": [],
+      "url": "https://sensor.neftalirj.com/",
+      "featured": true
     },
     {
       "name": "Poblana Muebleria",
       "isActive": false,
       "description": "Proyecto de Digitalización de una muebleria en Puebla, Mexico, enfocado en la venta de muebles y decoración para el hogar.",
       "highlights": [],
-      "url": "https://lapoblanamuebleria.com/"
+      "url": "https://lapoblanamuebleria.com/",
+      "featured": false
     },
     {
       "name": "Secorse",
@@ -299,7 +211,7 @@
       "description": "Software que administra y recupera carteras en Mexico respaldado con más de 20 años de experiencia.",
       "highlights": [],
       "url": "https://www.secorse.com.mx/",
-      "github": null
+      "featured": false
     },
     {
       "name": "Procobrar",
@@ -307,7 +219,117 @@
       "description": "Software de servicio de cobranza en Mexico, enfocado en la recuperación de carteras vencidas.",
       "highlights": [],
       "url": "https://www.procobrar.com.mx/",
-      "github": null
+      "featured": false
     }
-  ]
+  ],
+  "skills": [
+    {
+      "name": "Lenguajes y backend",
+      "keywords": [
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Python",
+        ".NET",
+        "NestJS",
+        "PHP",
+        "APIs REST",
+        "GraphQL",
+        "FastAPI (básico)"
+      ]
+    },
+    {
+      "name": "Frontend",
+      "keywords": [
+        "React",
+        "Next.js",
+        "Interfaces en JavaScript",
+        "Integración de APIs"
+      ]
+    },
+    {
+      "name": "Arquitectura",
+      "keywords": [
+        "Diseño de sistemas",
+        "Microservicios",
+        "Sistemas distribuidos",
+        "Diseño de APIs",
+        "Integración de sistemas"
+      ]
+    },
+    {
+      "name": "Bases de datos",
+      "keywords": [
+        "PostgreSQL",
+        "MySQL",
+        "SQL Server",
+        "MongoDB",
+        "DynamoDB",
+        "Redis"
+      ]
+    },
+    {
+      "name": "Nube y DevOps",
+      "keywords": [
+        "AWS Lambda",
+        "EC2",
+        "S3",
+        "CloudWatch",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "GitHub Actions",
+        "CI/CD"
+      ]
+    },
+    {
+      "name": "IA y automatización",
+      "keywords": [
+        "Vertex AI",
+        "LangChain",
+        "Flujos con LLM",
+        "Desarrollo asistido por IA",
+        "Prompt Engineering",
+        "Herramientas de OpenAI"
+      ]
+    },
+    {
+      "name": "Pruebas y operación",
+      "keywords": [
+        "Jest",
+        "Pruebas unitarias",
+        "Pruebas de API",
+        "Monitoreo",
+        "Respuesta a incidentes",
+        "Análisis de causa raíz",
+        "Diagnóstico en producción"
+      ]
+    },
+    {
+      "name": "Seguridad",
+      "keywords": [
+        "JWT",
+        "SSO",
+        "Autenticación",
+        "Autorización",
+        "Control de acceso basado en roles (RBAC)"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Español",
+      "fluency": "Nativo"
+    },
+    {
+      "language": "Inglés",
+      "fluency": "Profesional"
+    }
+  ],
+  "certificates": [],
+  "awards": [],
+  "publications": [],
+  "volunteer": [],
+  "interests": [],
+  "references": []
 }

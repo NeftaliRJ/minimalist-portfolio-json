@@ -1,6 +1,8 @@
 export interface CV {
+  meta: { lastModified: DateStr; version?: string }
   basics: Basics
   work: Array<Work>
+  leadership: Array<Work>
   volunteer: Array<Volunteer>
   education: Array<Education>
   awards: Array<Awards>
@@ -16,9 +18,10 @@ export interface CV {
 interface Basics {
   name: string
   label: string
+  headline?: string
   image: string
   email: string
-  phone: string
+  phone?: string
   url: string
   summary: string
   location: Location
@@ -26,11 +29,12 @@ interface Basics {
 }
 
 interface Location {
-  address: string
-  postalCode: string
+  address?: string
+  postalCode?: string
   city: string
   countryCode: string
   region: string
+  country?: string
 }
 
 interface Profiles {
@@ -42,7 +46,8 @@ interface Profiles {
 interface Work {
   name: string
   position: string
-  url: string
+  url?: string
+  location?: string
   startDate: DateStr
   endDate: DateStr | null
   summary: string
@@ -63,7 +68,7 @@ interface Volunteer {
 
 interface Skills {
   name: string
-  level: string
+  level?: string
   keywords: Array<string>
 }
 
@@ -98,6 +103,7 @@ interface Education {
   endDate: DateStr
   score: string
   courses: Array<string>
+  location?: string
 }
 
 interface Languages {
@@ -130,6 +136,7 @@ interface Projects {
   highlights: Highlight
   url: string
   github?: string
+  featured?: boolean
 }
 
 interface Interests {
@@ -142,4 +149,4 @@ interface References {
   reference: string
 }
 
-type Highlight = Array<String>
+type Highlight = Array<string>
